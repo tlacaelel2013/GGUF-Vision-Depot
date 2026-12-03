@@ -1,0 +1,149 @@
+{
+  "format": "independent-gzip-chunks-v1",
+  "repository": "ggml-org/SmolVLM-256M-Instruct-GGUF",
+  "revision": "b9e4379657e1450d04d02eec8e345667265b0a00",
+  "license": "apache-2.0",
+  "files": [
+    {
+      "file": "SmolVLM-256M-Instruct-Q8_0.gguf",
+      "bytes": 175054528,
+      "sha256": "2a31195d3769c0b0fd0a4906201666108834848db768af11de1d2cef7cd35e65",
+      "parts": [
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00000.gz",
+          "bytes": 14675112,
+          "raw_bytes": 16777216,
+          "sha256": "224cf7680cc3353deb1b5a9e5868d418a2342fd321b0370d60d3d45b78c4992d",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00000.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00001.gz",
+          "bytes": 15676316,
+          "raw_bytes": 16777216,
+          "sha256": "b5c770cc7c39b3072425b3858837b0fd6ad9ec071a2e0543f946bf56c2f3033c",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00001.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00002.gz",
+          "bytes": 15835520,
+          "raw_bytes": 16777216,
+          "sha256": "93a37f0072af534771418e7f7ca441c80439efe81b666d1885c9ea7477d93647",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00002.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00003.gz",
+          "bytes": 15791660,
+          "raw_bytes": 16777216,
+          "sha256": "7980c77800450ad48e92513278578af2e6b862f31b8faf106777408189dc1178",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00003.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00004.gz",
+          "bytes": 16175147,
+          "raw_bytes": 16777216,
+          "sha256": "344be593afcb5e5c5b11c73bfc33156dc2593d14d6ccae1036ed6361398deb51",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00004.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00005.gz",
+          "bytes": 16163636,
+          "raw_bytes": 16777216,
+          "sha256": "20fe71538a78d9a536e13674979ee1f35c53c5874238dbbbe5f2c93afa8b2106",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00005.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00006.gz",
+          "bytes": 16144741,
+          "raw_bytes": 16777216,
+          "sha256": "d513a4aca29fabadfe653fd4e5ffdd5f142edb6ec19d191602dfef8d5b2c9aaf",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00006.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00007.gz",
+          "bytes": 16114291,
+          "raw_bytes": 16777216,
+          "sha256": "1fb12945d6954ab9b6400e8e308fae0d6d1d59344493924af6eb94a08dc362fb",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00007.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00008.gz",
+          "bytes": 16106799,
+          "raw_bytes": 16777216,
+          "sha256": "5a523292ed1ae0b1dffc5d2c04a20fd2f25e51519ec788ecb30b6a7386956a3f",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00008.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00009.gz",
+          "bytes": 16167086,
+          "raw_bytes": 16777216,
+          "sha256": "2e90fe479bf49c754408e770e8a86f7d116cf3af98061e042d3a3c29fdcd61dd",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00009.gz"
+        },
+        {
+          "file": "SmolVLM-256M-Instruct-Q8_0.gguf.00010.gz",
+          "bytes": 7017818,
+          "raw_bytes": 7282368,
+          "sha256": "8b68bea7a7a2265fc59d3bdff23bc98811524a7fa8906bfa5b14258efc6c0fce",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/SmolVLM-256M-Instruct-Q8_0.gguf.00010.gz"
+        }
+      ]
+    },
+    {
+      "file": "mmproj-SmolVLM-256M-Instruct-Q8_0.gguf",
+      "bytes": 103769856,
+      "sha256": "7e943f7c53f0382a6fc41b6ee0c2def63ba4fded9ab8ed039cc9e2ab905e0edd",
+      "parts": [
+        {
+          "file": "mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00000.gz",
+          "bytes": 13430108,
+          "raw_bytes": 16777216,
+          "sha256": "2f697bbabd974faa1ac7e3e6cb4a1e55aa24c4dad3f6cb8504f6fb4aa704da3b",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00000.gz"
+        },
+        {
+          "file": "mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00001.gz",
+          "bytes": 16021893,
+          "raw_bytes": 16777216,
+          "sha256": "9fab0071d101eebf00ada021e066d60030a6e85c7e6cab9f647efd2ec7bf4592",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00001.gz"
+        },
+        {
+          "file": "mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00002.gz",
+          "bytes": 16102681,
+          "raw_bytes": 16777216,
+          "sha256": "bc8c2f7a88910852cdd3da7ae06fb924b4046f5b617ebb2e765d0da1e5eeec48",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00002.gz"
+        },
+        {
+          "file": "mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00003.gz",
+          "bytes": 16097667,
+          "raw_bytes": 16777216,
+          "sha256": "def83286023f8e1080f5bc3b9bedf83752b1d7465593646efa71f2ce98379c90",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00003.gz"
+        },
+        {
+          "file": "mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00004.gz",
+          "bytes": 16123593,
+          "raw_bytes": 16777216,
+          "sha256": "44a314a9582a75d0a89a13129af963add89b3efd263c8aa48cc0569d998737ab",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00004.gz"
+        },
+        {
+          "file": "mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00005.gz",
+          "bytes": 16130874,
+          "raw_bytes": 16777216,
+          "sha256": "7a1d5835544c0510ca5d1960f930767f343612200aeb1be55ab36a6452511fc8",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00005.gz"
+        },
+        {
+          "file": "mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00006.gz",
+          "bytes": 2990072,
+          "raw_bytes": 3106560,
+          "sha256": "4e7ec6a70cd3ae5e9910f5e0346fd02db27145e16671224bc3ef7511360b618d",
+          "url": "https://github.com/tlacaelel2013/GGUF-Vision-Depot/releases/download/vision-v1/mmproj-SmolVLM-256M-Instruct-Q8_0.gguf.00006.gz"
+        }
+      ]
+    }
+  ],
+  "id": "scout"
+}

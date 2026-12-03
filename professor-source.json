@@ -1,0 +1,105 @@
+{
+  "_id": "6806967c9e4eef155ed01435",
+  "id": "ggml-org/SmolVLM2-2.2B-Instruct-GGUF",
+  "private": false,
+  "tags": [
+    "gguf",
+    "base_model:HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+    "base_model:quantized:HuggingFaceTB/SmolVLM2-2.2B-Instruct",
+    "license:apache-2.0",
+    "endpoints_compatible",
+    "region:us",
+    "conversational"
+  ],
+  "downloads": 79450,
+  "likes": 43,
+  "modelId": "ggml-org/SmolVLM2-2.2B-Instruct-GGUF",
+  "author": "ggml-org",
+  "sha": "1bc3c9f74ceafd4c8d4411cc9cf188bba3798f91",
+  "lastModified": "2025-04-30T11:14:04.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {},
+  "cardData": {
+    "license": "apache-2.0",
+    "base_model": "HuggingFaceTB/SmolVLM2-2.2B-Instruct"
+  },
+  "gguf": {
+    "total": 1812563968,
+    "architecture": "llama",
+    "context_length": 8192,
+    "chat_template": "<|im_start|>{% for message in messages %}{{message['role'] | capitalize}}{% if message['content'][0]['type'] == 'image' %}{{':'}}{% else %}{{': '}}{% endif %}{% for line in message['content'] %}{% if line['type'] == 'text' %}{{line['text']}}{% elif line['type'] == 'image' %}{{ '<image>' }}{% endif %}{% endfor %}<end_of_utterance>\n{% endfor %}{% if add_generation_prompt %}{{ 'Assistant:' }}{% endif %}",
+    "bos_token": "<|im_start|>",
+    "eos_token": "<end_of_utterance>",
+    "totalFileSize": 3627118624
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "388480daecdb4c76395f4d46d8dbbf64ef099c97",
+      "size": 1878
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "4b9ad470fcafc47ea2b4cd098fe6adde59718c55",
+      "size": 271
+    },
+    {
+      "rfilename": "SmolVLM2-2.2B-Instruct-Q4_K_M.gguf",
+      "blobId": "ee2bc4a423a58358f5586012a952ff691e658704",
+      "size": 1112602656,
+      "lfs": {
+        "sha256": "0cf76814555b8665149075b74ab6b5c1d428ea1d3d01c1918c12012e8d7c9f58",
+        "size": 1112602656,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "SmolVLM2-2.2B-Instruct-Q8_0.gguf",
+      "blobId": "051bd6f45ae117e8f2d590e25eac97507d26de5a",
+      "size": 1927933984,
+      "lfs": {
+        "sha256": "c850ffa51b0708be8911766e1d35e8e71365e987c8efb2513a7f237baade074f",
+        "size": 1927933984,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "SmolVLM2-2.2B-Instruct-f16.gguf",
+      "blobId": "93f8bf8db1e831708e43ba6f80de1d640ba81ac4",
+      "size": 3627118624,
+      "lfs": {
+        "sha256": "130fa481047c0e680e6e6d6a13a67210b747f16b722084fdac8f23f5e9fe6122",
+        "size": 3627118624,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "mmproj-SmolVLM2-2.2B-Instruct-Q8_0.gguf",
+      "blobId": "dc5a0b107ef82a4672a0f702073845c997605677",
+      "size": 592523200,
+      "lfs": {
+        "sha256": "ae07ea1facd07dd3230c4483b63e8cda96c6944ad2481f33d531f79e892dd024",
+        "size": 592523200,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "mmproj-SmolVLM2-2.2B-Instruct-f16.gguf",
+      "blobId": "8f6a7c06053f18b533d05b8fd5e1eef5a12e5562",
+      "size": 872303680,
+      "lfs": {
+        "sha256": "db9a3a1648cab1ebc3af4a2b0c8145dd8faebf6f7dd7b16e7dc1842229f14ac4",
+        "size": 872303680,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "spaces": [
+    "launch-calcium/SmolVLM2-2.2B",
+    "launch-calcium/SmolVLM2-2.2B-CodingAgent"
+  ],
+  "createdAt": "2025-04-21T19:03:24.000Z",
+  "usedStorage": 8132482144
+}
